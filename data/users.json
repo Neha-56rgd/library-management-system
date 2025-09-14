@@ -1,20 +1,29 @@
 [
-    {
-        "id": 1,
-        "name": "Alice Johnson",
-        "email": "alice.johnson@example.com",
-        "membership": "premium"
-    },
-    {
-        "id": 2,
-        "name": "Bob Smith",
-        "email": "bob.smith@example.com",
-        "membership": "standard"
-    },
-    {
-        "id": 3,
-        "name": "Carol Lee",
-        "email": "carol.lee@example.com",
-        "membership": "premium"
-    }
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "password": "password123",
+    "subscriptionType": "Premium",
+    "subscriptionDate": "2024-05-01",
+    "issuedBook": "1"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob.smith@example.com",
+    "password": "securepass456",
+    "subscriptionType": "Basic",
+    "subscriptionDate": "2024-04-15",
+    "issuedBook": "2"
+  },
+  {
+    "id": 3,
+    "name": "Carol Lee",
+    "email": "carol.lee@example.com",
+    "password": "mysecret789",
+    "subscriptionType": "Standard",
+    "subscriptionDate": "2024-06-10",
+    "issuedBook": "3"
+  }
 ]
