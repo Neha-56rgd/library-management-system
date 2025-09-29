@@ -50,3 +50,14 @@ npm i nodemon
 npm run dev
 
 To restore node and package files.json ----> npm i/npm install
+ To install mongoose -
+npm i mongoose
+
+ npm i dotenv
+
+## mvc architecture
+ 1. m: model (Structure of our MongoDB)
+ 2. v: view (Frontend)
+ 3. c: controller (Brain/Logic of a route)
+
+## DTO (Dtat Transfer Object)
